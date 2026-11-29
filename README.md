@@ -1,14 +1,11 @@
 # Circuit Breaker
 - Decorators and tools that can easily apply the [Circuit Breaker pattern](https://en.wikipedia.org/wiki/Circuit_breaker_design_pattern).
-- **Node version >= 16**
+- CI tests maintained Node.js LTS releases (22, 24, and 26).
   - Depends on worker thread and BroadcastChannel.
 
 [![NPM Version](https://badge.fury.io/js/node-circuit-breaker.svg)](https://www.npmjs.com/package/node-circuit-breaker)
 [![License](https://img.shields.io/github/license/kibae/node-circuit-breaker)](https://github.com/kibae/node-circuit-breaker/blob/main/LICENSE)
 ----
-[![Node.js(16) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs16.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs16.yml)
-[![Node.js(18) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs18.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs18.yml)
-[![Node.js(20) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs20.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs20.yml)
 [![Node.js(22) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs22.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs22.yml)
 [![Node.js(24) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs24.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs24.yml)
 [![Node.js(26) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs26.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs26.yml)

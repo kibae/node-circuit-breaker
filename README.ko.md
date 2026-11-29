@@ -1,9 +1,11 @@
 # Circuit Breaker
 - [Circuit Breaker pattern](https://en.wikipedia.org/wiki/Circuit_breaker_design_pattern)을 쉽게 적용할 수 있는 Decorator 
-- **Node version >= 16**
+- CI는 공식 지원 중인 Node.js LTS 버전(22, 24, 26)에서 테스트합니다.
   - Worker thread, BroadcastChannel를 활용합니다.
 
-[![Node.js CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/node.js.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/node.js.yml)
+[![Node.js(22) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs22.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs22.yml)
+[![Node.js(24) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs24.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs24.yml)
+[![Node.js(26) CI](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs26.yml/badge.svg)](https://github.com/kibae/node-circuit-breaker/actions/workflows/nodejs26.yml)
 [![NPM Version](https://badge.fury.io/js/node-circuit-breaker.svg)](https://www.npmjs.com/package/node-circuit-breaker)
 [![License](https://img.shields.io/github/license/kibae/node-circuit-breaker)](https://github.com/kibae/node-circuit-breaker/blob/main/LICENSE)
 
