@@ -1,6 +1,6 @@
 {
   "name": "node-circuit-breaker",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Circuit Breaker: Decorators and tools that can easily apply the Circuit Breaker pattern.",
   "homepage": "https://github.com/kibae/node-circuit-breaker",
   "repository": {
@@ -12,8 +12,7 @@
   "scripts": {
     "test": "npm run build; cp dist/circuit-breaker-worker.js src/; jest",
     "test:watch": "jest --watch",
-    "build": "tsc -p tsconfig.build.json",
-    "publish": "rm -rf dist/* ; npm run build && npm publish --access public"
+    "build": "tsc -p tsconfig.build.json"
   },
   "keywords": [
     "Circuit Breaker",
